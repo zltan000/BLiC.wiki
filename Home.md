@@ -3,7 +3,7 @@ Welcome to the BLiC wiki!
 Here I list simple usages of BLiC package, bugs are solving and uploads are on the way!
 
 ### import:
-import BLiC
+import BLiC \n
 from BLiC.CalcBoxes import CalcBoxes
 
 ### initialize:
